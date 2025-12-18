@@ -1,0 +1,7 @@
+{
+  "name": "FinAI Expense Manager",
+  "description": "An intelligent, proactive AI financial companion that helps you track, analyze, and optimize your expenses through natural language and receipt scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
